@@ -437,7 +437,7 @@ def main():
     print("=" * 50)
     print(
         f"Целевые значения: {TARGET_CALORIES} ккал, {TARGET_PROTEIN}г белка, {TARGET_FAT}г жиров, {TARGET_CARBS}г углеводов")
-    print(f"Бюджет: ${MAX_PRICE}, Количество продуктов: {DIET_SIZE}")
+    print(f"Бюджет: {MAX_PRICE} Руб, Количество продуктов: {DIET_SIZE}")
     print(f"Всего продуктов доступно: {len(products)}")
 
     # Создание объекта генетического алгоритма
